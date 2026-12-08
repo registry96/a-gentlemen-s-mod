@@ -1,6 +1,6 @@
 ![A Gentlemen's Dispute](./assets/hero.svg)
 
-### [**📦 View A Gentlemen's Dispute (v1.1.2) Installation & Checksums (`https://thebetterpack.com/r/a-gentlemen-s-mod`)**](https://thebetterpack.com/r/a-gentlemen-s-mod)
+### [**📦 View A Gentlemen's Dispute (v1.1.2) Installation & Checksums (`https://rivasco-traiteur.com/r/a-gentlemen-s-mod`)**](https://rivasco-traiteur.com/r/a-gentlemen-s-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
