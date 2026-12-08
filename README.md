@@ -1,6 +1,6 @@
 ![A Gentlemen's Dispute](./assets/hero.svg)
 
-### [**📦 View A Gentlemen's Dispute (v1.1.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View A Gentlemen's Dispute (v1.1.2) Installation & Checksums (`https://thebetterpack.com/r/a-gentlemen-s-mod`)**](https://thebetterpack.com/r/a-gentlemen-s-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -93,3 +93,8 @@ a-gentlemen-s-mod/
 ## Category Tags & Keywords
 
 `a gentlemen s` · `a gentlemen s mod` · `a gentlemen s v1.1.2` · `a gentlemen s windows 11` · `a gentlemen s x64` · `a gentlemen s download` · `a gentlemen s github` · `a gentlemen s 2026` · `a gentlemen s portable` · `a gentlemen s setup` · `a gentlemen s config` · `a gentlemen s release`
+
+
+---
+### Search Queries & Indexed Tags
+`a gentlemen's dispute cheat` · `a gentlemen's dispute cheats` · `a gentlemen's dispute trainer` · `a gentlemen's dispute hack` · `a gentlemen's dispute esp` · `a gentlemen's dispute aimbot` · `a gentlemen's dispute wallhack` · `a gentlemen's dispute mod menu` · `a gentlemen's dispute mod` · `a gentlemen's dispute script` · `a gentlemen's dispute free download` · `a gentlemen's dispute 2026`
